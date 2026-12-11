@@ -185,7 +185,7 @@
   <a href="https://gudaochangsheng.github.io/">Lei Wang</a><sup>1*</sup>,
   <a href="https://gudaochangsheng.github.io/WaDi-Page/">Dong Xiang</a><sup>1*</sup>,
   <a href="https://sen-mao.github.io/">Senmao Li</a><sup>2</sup>,
-  <a href="https://gudaochangsheng.github.io/WaDi-Page/">Yunlong Xi</a><sup>3</sup>,
+  <a href="https://gudaochangsheng.github.io/WaDi-Page/">Yunlong Xi</a><sup>3‡</sup>,
   <a href="https://gudaochangsheng.github.io/WaDi-Page/">Yudong Zhu</a><sup>3‡</sup>,
   <a href="https://scholar.google.com/citations?user=huWpVyEAAAAJ&hl=en">Ming-Ming Cheng</a><sup>1</sup>,
   <a href="https://yaxingwang.github.io/">Yaxing Wang</a><sup>4†</sup>,
