@@ -21,10 +21,20 @@
 <div align="center">
 
 <h2>🚀 Try WaDi Online</h2>
+
 <a href="https://huggingface.co/spaces/gudaochangsheng/WaDi-1.5">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=2500&pause=1000&color=FFB000&center=true&vCenter=true&width=520&lines=Try+WaDi-1.5+Online;One-step+Image+Generation+Demo;Run+Directly+in+Your+Browser"
-    alt="Try WaDi Online"
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=2500&pause=1000&color=FFB000&center=true&vCenter=true&width=600&lines=Try+WaDi-1.5+Online;One-Step+Image+Generation;Run+Directly+in+Your+Browser"
+    alt="WaDi-1.5 Image Generation Demo"
+  />
+</a>
+
+<br>
+
+<a href="https://huggingface.co/spaces/gudaochangsheng/wadi_h3">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=2500&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Try+WaDi-H3+Online;Few-Step+Video+Generation;Run+Directly+in+Your+Browser"
+    alt="WaDi-H3 Video Generation Demo"
   />
 </a>
 
