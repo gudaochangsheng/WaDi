@@ -265,7 +265,7 @@ The conference version (CVPR 2026) covers one-step image synthesis. This journal
 
 ## 📰 News
 
-- **[2026]** 🔥 **Extended journal version (arXiv)**: WaDi is extended from one-step image synthesis to few-step video generation — adding **causal asymmetric** distillation and **joint audio-video** distillation, with new VBench (Wan2.1) and VideoGen-Eval (MiniMax-H3) benchmarks. Image & video weights and inference code are released; video training code is coming soon.
+- **[2026]** 🔥 **Extended journal version (arXiv)**: WaDi is extended from one-step image synthesis to few-step video generation — adding **causal asymmetric** distillation and **joint audio-video** distillation, with new VBench (Wan2.1) and VideoGen-Eval (MiniMax-H3) benchmarks. Image & video weights and inference code are released.
 - **[May 23, 2026]** WaDi has been officially published in **CVPR 2026, Denver, Colorado [Main Conference]**.
 
 ## ✅ Updates
